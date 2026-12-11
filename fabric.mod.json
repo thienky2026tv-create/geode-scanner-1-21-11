@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "geodescanner",
+  "version": "2.0.0",
+  "name": "Geode Max & Hollow ESP",
+  "description": "Finds the largest Amethyst Geode, highlights it in 3D ESP, and marks large hollow spaces below it.",
+  "authors": ["CustomMod"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.geodescanner.GeodeScannerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
